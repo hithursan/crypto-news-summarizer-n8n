@@ -36,7 +36,7 @@ An automated n8n workflow that fetches daily top cryptocurrency news from GNews 
 
 ### 1. Clone this repository
 ```bash
-git clone [https://github.com/hithursan/Crypto-News-Summarizer-n8n.git](https://github.com/hithursan/Crypto-News-Summarizer-n8n.git)
+git clone git clone https://github.com/hithursan/Crypto-News-Summarizer-n8n.git
 cd Crypto-News-Summarizer-n8n
 ```
 
